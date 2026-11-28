@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "oblvionranks",
+  "version": "${version}",
+  "name": "OBLVION Ranks & Nicknames",
+  "description": "Starter server-side rank and nickname commands for OBLVION SMP.",
+  "authors": ["OBLVION SMP"],
+  "environment": "server",
+  "entrypoints": { "main": ["com.oblvion.ranks.OblvionRanks"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.166.0+26.3"
+  }
+}
